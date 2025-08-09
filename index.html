@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html translate="no" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Green Api Console</title>
+    <meta property="og:title" content="GREEN API CONSOLE personal account for managing the WhatsApp messaging service" />
+    <meta property="og:description" content="GREEN API: WhatsApp API on any language PHP, JavaScript, 1C, Python, Java, C#, VBA etc." />
+    <meta property="og:image" itemprop="image" content="https://console.green-api.com/img/og_image.jpg" />
+    <meta property="og:image:secure_url" itemprop="image" content="https://console.green-api.com/img/og_image.jpg" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="GREEN API CONSOLE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://console.green-api.com" />
+    <meta property="og:image:width" content="400"/>
+    <meta property="og:image:height" content="225"/>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-M3BVXJGK"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3QVNKB58Q"></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'GTM-M3BVXJGK');
+      gtag('config', 'G-D3QVNKB58Q');
+    </script>
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript" >
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+      const metricCode = window.location.hostname === 'console.greenapi.com' ? 94355259 : 62362687;
+
+      ym(metricCode, "init", {
+        defer: true,
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+      });
+    </script>
+    <!-- /Yandex.Metrika counter -->
+    <script>
+      const language = localStorage.getItem('i18nextLng');
+
+      let telegram = 'https://t.me/greenapi_support_eng_bot';
+      let phone = '77273122366';
+
+      if (language === 'ru') {
+        telegram = 'https://t.me/greenapi_support_ru_bot';
+        phone = '79993331223';
+      }
+
+      if (language === 'he') {
+        telegram = 'https://t.me/greenapi_support_il_bot';
+        phone = '972555076871';
+      }
+
+      window.hdeContactWidgetCustom = {
+        size: 32,
+        position: language === 'he' ? 'bottom-left' : 'bottom-right',
+        direction: 'top',
+        bg: '3B9702',
+        color: 'FFFFFF',
+        buttons: [
+          {
+            source: 'chat',
+            bg: 'FF8C00',
+          },
+          {
+            source: 'telegram',
+            url: telegram,
+          },
+          {
+            source: 'whatsapp',
+            url: `https://api.whatsapp.com/send/?phone=${phone}`,
+          },
+        ],
+      };
+    </script>
+    <script>
+      const script = document.createElement('script');
+
+      script.src = 'https://cdn5.helpdeskeddy.com//js/contact-widget.js';
+      script.id = 'hde-contact-widget';
+      script.dataset.assetsHost = '//cdn5.helpdeskeddy.com/';
+      script.dataset.host = 'support.green-api.com';
+      script.dataset.chatWidth = '350';
+      script.dataset.chatHeight = '500';
+      script.dataset.lang = language || 'ru';
+
+      document.head.append(script);
+    </script>
+    <style> #hde-contact-container #hde-contact-list li { font-size: 32px; }</style>
+
+    <script>
+      const themeFromLocalStorage = localStorage.getItem('theme');
+
+      if (
+              themeFromLocalStorage &&
+              (themeFromLocalStorage === 'dark' || themeFromLocalStorage === 'default')
+      ) {
+        document.documentElement.classList.add(`${themeFromLocalStorage}-theme`);
+      }
+    </script>
+    <script type="module" crossorigin src="/assets_1.3.6/index.92038.js"></script>
+    <link rel="stylesheet" href="/assets_1.3.6/index.92038.css">
+  </head>
+  <body class="notranslate">
+    <div id="app-navbar-notch"></div>
+    <div id="root"></div>
+    
+  </body>
+</html>
